@@ -68,8 +68,19 @@ user_groups:
 - Visitors
 ---
 
-I am a Professor of <a href="https://anthropology.washington.edu/">Archaeology</a>, and the Director of the <a href="https://dataminor.uw.edu/">interdisciplinary Minor in Data Science</a>. My other local affiliations include the <a href="http://escience.washington.edu/">eScience Institute</a>, <a href="http://www.washington.edu/burkemuseum/">the Burke Museum</a>, the <a href="http://www.csss.washington.edu/">Center for Statistics and Social Sciences</a>, the <a href="http://depts.washington.edu/qrc/">Quaternary Research Center</a>, and the <a href="https://jsis.washington.edu/seac/">Southeast Asia Center</a>.  
 <p>
-My main research activities combine models from evolutionary ecology with analyses of archaeological evidence to investigate past human behaviour. Specific interests include hominin dispersals into mainland Southeast Asia, forager technologies and ecology in Australia, mainland Southeast Asia and elsewhere. I analyse how archaeology engages with local and online communities, and with popular culture. I am also interested in techniques and methods for <a href="http://uwescience.github.io/reproducible/">reproducible research and open science</a>. I  supervise the UW Geoarchaeology Laboratory. I welcome applications from prospective graduate students with a strong background in archaeological science, natural sciences, and quantitative methods.
+I am a Professor of <a href="https://anthropology.washington.edu/">Archaeology</a> and the Director of the <a href="https://dataminor.uw.edu/">Interdisciplinary Minor in Data Science</a>. My other local affiliations include the <a href="http://escience.washington.edu/">eScience Institute</a>, <a href="http://www.washington.edu/burkemuseum/">the Burke Museum</a>, the <a href="http://www.csss.washington.edu/">Center for Statistics and Social Sciences</a>, the <a href="http://depts.washington.edu/qrc/">Quaternary Research Center</a>, and the <a href="https://jsis.washington.edu/seac/">Southeast Asia Center</a>.
+</p>
 
+<p>
+My research combines evolutionary ecology, <a href="https://doi.org/10.1016/j.jas.2005.03.009">geoarchaeology</a>, and quantitative analysis of <a href="https://doi.org/10.1007/s10816-026-09828-7">stone artifact technology</a> to investigate past human behaviour and environmental adaptation. Geographically, my fieldwork and collaborations span <a href="https://doi.org/10.1038/nature22968">Australia</a>, <a href="https://doi.org/10.15184/aqy.2021.144">mainland Southeast Asia</a>, and <a href="https://doi.org/10.1038/s41586-018-0710-1">China</a>. I supervise the UW Geoarchaeology Laboratory and develop workflows for <a href="https://doi.org/10.1007/s10816-015-9272-9">computational reproducibility</a> and <a href="http://uwescience.github.io/reproducible/">open science</a> in archaeology using R and open-source tools.
+</p>
+
+<p>
+A central part of my work examines how archaeology engages with descendant, local, and public communities. This includes collaborative projects with Indigenous partners and Traditional Owners on <a href="https://doi.org/10.1038/s41467-020-14723-0">Aboriginal cultural landscapes</a>, tribal cultural resource management training in the Pacific Northwest, and research on <a href="https://doi.org/10.26721/spafajournal.v4i0.625">research ethics and community accountability</a>, <a href="https://doi.org/10.1080/00293652.2020.1837233">open access and equitable participation</a>, <a href="https://doi.org/10.1177/20539517211017304">cultural heritage activism in online communities</a>, and <a href="https://doi.org/10.1080/00438243.2010.497386">archaeology in popular culture</a>.
+</p>
+
+<p>
+I welcome inquiries from prospective PhD students interested in primary advising or co-advising across archaeological science, geoarchaeology, lithic analysis, heritage and community-engaged archaeology, and quantitative or computational methods in any region. Students from diverse academic backgrounds who want to build skills in data science, and reproducible research are especially encouraged to apply.
+</p>
 <a rel="me" href="https://mastodon.social/@benmarwick"></a>
