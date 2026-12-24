@@ -77,7 +77,7 @@ My research combines evolutionary ecology, <a href="https://doi.org/10.1016/j.ja
 </p>
 
 <p>
-A central part of my work examines how archaeology engages with descendant, local, and public communities. This includes collaborative projects with Indigenous partners and Traditional Owners on <a href="https://doi.org/10.1038/s41467-020-14723-0">Aboriginal cultural landscapes</a>, tribal cultural resource management training in the Pacific Northwest, and research on <a href="https://doi.org/10.26721/spafajournal.v4i0.625">research ethics and community accountability</a>, <a href="https://doi.org/10.1080/00293652.2020.1837233">open access and equitable participation</a>, <a href="https://doi.org/10.1177/20539517211017304">cultural heritage activism in online communities</a>, and <a href="https://doi.org/10.1080/00438243.2010.497386">archaeology in popular culture</a>.
+A central part of my work examines how archaeology engages with descendant, local, and public communities. This includes collaborative projects with Indigenous partners and Traditional Owners on <a href="https://doi.org/10.1038/s41467-020-14723-0">Aboriginal cultural landscapes</a>, and research on <a href="https://doi.org/10.26721/spafajournal.v4i0.625">research ethics and community accountability</a>, <a href="https://doi.org/10.1080/00293652.2020.1837233">open access and equitable participation</a>, <a href="https://doi.org/10.1177/20539517211017304">cultural heritage activism in online communities</a>, and <a href="https://doi.org/10.1080/00438243.2010.497386">archaeology in popular culture</a>.
 </p>
 
 <p>
