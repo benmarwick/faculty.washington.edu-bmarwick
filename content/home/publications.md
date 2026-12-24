@@ -72,6 +72,8 @@ subtitle = "Scholarly publications & pre-prints"
 
 <!-- Beck., J and B. Marwick (2025 under review) Pushing the Envelope: Creative Change in Peer Review. _American Anthropologist_ [[PDF](http://faculty.washington.edu/bmarwick/PDFs/)] [[DOI](http://doi.org/)] <span data-badge-popover="right" data-badge-type="4" data-doi="" class="altmetric-embed" style="display: inline"></span> -->
 
+Cooper S., Rosner A., Oryn E., Vernon K.B., Marwick B. (2026). Geometric signs reveal a continuum rather than discrete cultural groups in the Aurignacian. _PLOS ONE_ 21(12): e0361328. [[DOI](https://doi.org/10.1371/journal.pone.0361328)] <span data-badge-popover="right" data-badge-type="4" data-doi="10.1371/journal.pone.0361328" class="altmetric-embed" style="display: inline"></span> 
+
 Xiao, P. Y., Ruan, Q. J., Delpiano, D., Peresani, M., Jia, Z. X., Yang, L. J., ... B. Marwick and Li, H. (2026). The Quina Landscape: A regional Middle Palaeolithic technological system on the southeastern margin of the Tibetan Plateau. _Palaeogeography, Palaeoclimatology, Palaeoecology_, 114354. [[DOI](https://doi.org/10.1016/j.palaeo.2026.114354)] <span data-badge-popover="right" data-badge-type="4" data-doi="10.1016/j.palaeo.2026.114354" class="altmetric-embed" style="display: inline"></span> 
 
 Li, H., Ruan, Q., Jia, Z., Chen, Q., Xiao, P., Wei, J., ... B. Marwick and Chen, F. (2026). Southeastern Tibetan Plateau: A nexus for high-altitude hominin adaptation and dispersal. _Palaeogeography, Palaeoclimatology, Palaeoecology_, 114418. [[DOI](https://doi.org/10.1016/j.palaeo.2026.114418)] <span data-badge-popover="right" data-badge-type="4" data-doi="10.1016/j.palaeo.2026.114418" class="altmetric-embed" style="display: inline"></span> 
