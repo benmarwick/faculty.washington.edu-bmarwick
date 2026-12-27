@@ -70,7 +70,7 @@ subtitle = "Scholarly publications & pre-prints"
 
 <h2>2026</h2> 
 
-<!-- Beck., J and B. Marwick (2025 under review) Pushing the Envelope: Creative Change in Peer Review. _American Anthropologist_ [[PDF](http://faculty.washington.edu/bmarwick/PDFs/)] [[DOI](http://doi.org/)] <span data-badge-popover="right" data-badge-type="4" data-doi="" class="altmetric-embed" style="display: inline"></span> -->
+Beck, J., and B. Marwick. (2026). Reviewing Peer Review: Identifying Issues and Interventions in Anthropology. _American Anthropologist_.   [[DOI](https://doi.org/10.1111/aman.70150)] <span data-badge-popover="right" data-badge-type="4" data-doi="10.1111/aman.70150" class="altmetric-embed" style="display: inline"></span> 
 
 Cooper S., Rosner A., Oryn E., Vernon K.B., Marwick B. (2026). Geometric signs reveal a continuum rather than discrete cultural groups in the Aurignacian. _PLOS ONE_ 21(12): e0361328. [[DOI](https://doi.org/10.1371/journal.pone.0361328)] <span data-badge-popover="right" data-badge-type="4" data-doi="10.1371/journal.pone.0361328" class="altmetric-embed" style="display: inline"></span> 
 
